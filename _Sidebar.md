@@ -4,6 +4,9 @@
 * Geometry Prep
 * Surface Mesh
 * [[Volume Mesh]]
+    * Trim
+    * Poly
+    * Prism Layers
 
 **Solver Settings**
 
