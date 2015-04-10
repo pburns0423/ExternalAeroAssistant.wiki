@@ -6,7 +6,7 @@
 * [[Volume Mesh]]
     * Trim
     * Poly
-    * Prism Layers
+    * [[Prism Layers]]
 
 **Solver Settings**
 
