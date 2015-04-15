@@ -10,3 +10,5 @@
     * Create an XY Plot to show the theoretical u+ vs y+ distribution for a given prism layer specification
 
 ### Layout
+
+I'm wondering if this is going to get a bit crowded when we include both the prism layer specifications and the boundary layer properties sections. I guess we need to throw out some layouts before I get worried about it not fitting.
