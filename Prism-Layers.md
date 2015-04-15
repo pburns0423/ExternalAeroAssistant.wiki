@@ -15,4 +15,4 @@ I'm wondering if this is going to get a bit crowded when we include both the pri
 
 <img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/Layout0.png" alt="Draft layout for prism layer tool" />
 
-For the above layout, I would have all computed values be written to the output window and the red Stretching Parameter text would update for different combinations of stretching function and distribution mode.
+For the above layout, I would have all computed values be written to the output window and the red **_Stretching Parameter_** text would update for different combinations of stretching function and distribution mode.
