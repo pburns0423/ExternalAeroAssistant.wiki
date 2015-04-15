@@ -12,3 +12,7 @@
 ### Layout
 
 I'm wondering if this is going to get a bit crowded when we include both the prism layer specifications and the boundary layer properties sections. I guess we need to throw out some layouts before I get worried about it not fitting.
+
+<img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/Layout0.png" alt="Draft layout for prism layer tool" />
+
+For the above layout, I would have all computed values be written to the output window.
