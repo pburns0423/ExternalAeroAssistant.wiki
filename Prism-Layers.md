@@ -3,7 +3,7 @@
 * Have prism layer calculator read in initial values from a mesh continua/operation the user chooses
 * Limit ourselves to the 6 prism layer setting permutations (2 stretching functions & 3 specifications)
 * Calculate secondary prism layer quantities (which will depend on the permutation) based on user specified values, e.g. - near-wall thickness, near-core thickness, esimtated NCLAR, ...
-* Separate the Calculation of prism layer properties with the Updating of the mesh continua/operation
+* Separate the **_calculation_** of prism layer properties with the _**updating**_ of the mesh continua/operation
 * Estimate boundary layer properties based on a user input of U_inf and \nu 
     * Calculate y+ values, the distance can take either the calculated near-wall spacing or a user-input value
     * Calculate total boundary layer thickness (based on flat plate, standard Re-based growth) and determine if prism layer total thickness is adequate
