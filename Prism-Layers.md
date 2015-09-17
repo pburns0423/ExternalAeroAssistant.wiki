@@ -1,7 +1,10 @@
-### General Scope
-*==================
-*Version 1 Release
-*==================
+# General Scope
+
+## V2 update (9/17/15)
+* Want to make y+ calculator similar to cfd-online. See http://www.cfd-online.com/Tools/yplus.php
+* Trevor has an updated design for the calculator app
+
+## Update 1 (4/15/15)
 
 * Have prism layer calculator read in initial values from a mesh continua/operation the user chooses
 * Limit ourselves to the 6 prism layer setting permutations (2 stretching functions & 3 specifications)
