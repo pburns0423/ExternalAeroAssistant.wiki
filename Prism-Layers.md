@@ -2,9 +2,14 @@
 
 ## v0.1 (9/17/15)
 * Want to make y+ calculator similar to cfd-online. See http://www.cfd-online.com/Tools/yplus.php
+    * Should we add a calculation method based on target y+ and stretching ratio.
 * Trevor has an updated design for the calculator app
 
 <img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/Layout0.1.png" alt="Updated draft layout showing y+ calculator" />
+
+* Instead of plotting the estimated y+ along with the theoretical u+/y+ curve, maybe we should just list out the y+ values vs prism layer index and then give a summary of the type of prism layer mesh generated, examples below.
+    * "You have generated a low y+ mesh with a near wall y+ of 1.0. There are 5 cells in the range of 0 <= y+ <= 15 and 20 cells in the range 0 <= y+ <= 200. With this type of near-wall spacing, it is typical to use a stretching ratio in the range 1.15 <= r <= 1.3"
+    * "You have generated a high y+ mesh with a near wall y+ of 50.0. There are 8 cells in the range 30 <= y+ <= 200. With this type of near-wall spacing, it is typical to use a stretching ratio in the range of 1.3 <= r <= 1.5"
 
 ## v0.0 (4/15/15)
 
