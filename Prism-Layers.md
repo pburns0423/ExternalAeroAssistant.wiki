@@ -3,7 +3,7 @@
 ## v0.1 (9/17/15)
 * Want to make y+ calculator similar to cfd-online. See http://www.cfd-online.com/Tools/yplus.php
     * Should we add a calculation method based on target y+ and stretching ratio.
-* Trevor has an updated design for the calculator app
+* Trevor has an updated design for the calculator app (below) but I think this is too cluttered. Need to keep it simple.
 
 <img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/Layout0.1.png" alt="Updated draft layout showing y+ calculator" />
 
