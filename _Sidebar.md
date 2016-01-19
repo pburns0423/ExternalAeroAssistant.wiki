@@ -2,8 +2,7 @@
 
 **Pre-processing**
 
-* [[Geometry Origin/Import]]
-* Geometry Prep
+* [[Geometry Prep]]
 * Meshing
     * Surface
     * Trim
