@@ -6,7 +6,7 @@
   * Task 1
 
 **Trevor**
-  * Geometry prep
+  * Geometry prep (add AeroCad functionality, e.g. - farfield creation, ...)
 
 **Jeremy**
   * Task 1
