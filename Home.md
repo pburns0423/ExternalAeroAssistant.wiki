@@ -2,7 +2,7 @@ Welcome to the ExternalAeroAssistant wiki! The goal of this project is to take b
 
 **Goals**
 
-The overall goal of the assistant will be to streamline the set-up and meshing of a standard external aero case...
+The overall goal of the assistant will be to streamline the tasks common to a standard external aero analysis. We'd like this assistant to be able to both stand on its own for new users as well as providing a template upon which a larger company could expand for an internal tool.
 
 <img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/coverPage.png" alt="Outline for External Aero Simulation Assistant" height="500" width="600"/>
 
