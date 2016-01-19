@@ -1,6 +1,10 @@
-# Planning and Scope Notes
+### v1.0 (12/29/15)
+* Decided to split the concept into two separate tools; one for calculating a near-wall thickness based on a target y+ value and another for calculating prism layer specific properties.
 
-## v0.1 (9/17/15)
+<img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/WallYp.png" alt="Final layout for the wall y+ calculator" />
+<img src="https://github.com/pburns0423/ExternalAeroAssistant/blob/master/src/img/PrismLayerCalc.png" alt="Final layour for the prism layer calculator" />
+
+### v0.1 (09/17/15)
 * Want to make y+ calculator similar to cfd-online. See http://www.cfd-online.com/Tools/yplus.php
     * Should we add a calculation method based on target y+ and stretching ratio.
 * Trevor has an updated design for the calculator app (below) but I think this is too cluttered. Need to keep it simple.
@@ -11,7 +15,7 @@
     * "You have generated a low y+ mesh with a near wall y+ of 1.0. There are 5 cells in the range of 0 <= y+ <= 15 and 20 cells in the range 0 <= y+ <= 200. With this type of near-wall spacing, it is typical to use a stretching ratio in the range 1.15 <= r <= 1.3"
     * "You have generated a high y+ mesh with a near wall y+ of 50.0. There are 8 cells in the range 30 <= y+ <= 200. With this type of near-wall spacing, it is typical to use a stretching ratio in the range of 1.3 <= r <= 1.5"
 
-## v0.0 (4/15/15)
+### v0.0 (04/15/15)
 
 * Have prism layer calculator read in initial values from a mesh continua/operation the user chooses
 * Limit ourselves to the 6 prism layer setting permutations (2 stretching functions & 3 specifications)
