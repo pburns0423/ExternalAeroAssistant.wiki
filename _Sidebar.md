@@ -13,7 +13,7 @@
 
 **Solver Settings**
 
-* Define Flight Physics
+* [[Define Flight Physics]]
 * Setting up Solvers
 
 **Post-processing**
